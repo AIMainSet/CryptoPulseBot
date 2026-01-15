@@ -1,0 +1,103 @@
+2026-01-11 02:42:28 - __main__ - [32mINFO[0m - ✅ База данных инициализирована
+2026-01-11 02:42:29 - __main__ - [32mINFO[0m - ✅ Подключение к ByBit установлено
+2026-01-11 02:42:29 - __main__ - [32mINFO[0m - 👥 Найдено PREMIUM пользователей: 1
+2026-01-11 02:42:29 - __main__ - [32mINFO[0m -    👤 924451210: BTC/USDT,ETH/USDT,SOL/USDT,BNB/USDT
+2026-01-11 02:42:29 - core.market_worker - [32mINFO[0m - Market Worker конфигурация: анализ каждые 120с, трекинг каждые 15с, макс 15 пар
+2026-01-11 02:42:29 - __main__ - [32mINFO[0m - ✅ MarketWorker инициализирован
+2026-01-11 02:42:29 - __main__ - [32mINFO[0m - ✅ Команды бота установлены
+2026-01-11 02:42:29 - __main__ - [32mINFO[0m - 🚀 Бот запущен и готов к работе!
+2026-01-11 02:42:29 - __main__ - [32mINFO[0m - 📊 MarketWorker запущен в фоновом режиме
+2026-01-11 02:42:29 - __main__ - [32mINFO[0m - 🚀 Запуск основного MarketWorker...
+2026-01-11 02:42:29 - core.market_worker - [32mINFO[0m - 🚀 Запуск оптимизированного MarketWorker...
+2026-01-11 02:42:29 - core.signal_tracker_service - [32mINFO[0m - ✅ Загружено 1 активных сигналов из БД
+2026-01-11 02:42:29 - core.market_worker - [32mINFO[0m - 🎯 Запуск цикла отслеживания сигналов
+2026-01-11 02:42:29 - core.market_worker - [32mINFO[0m - 📊 Запуск цикла анализа рынка
+2026-01-11 02:42:29 - core.market_worker - [32mINFO[0m - 🔔 Запуск цикла проверки подписок
+2026-01-11 02:42:29 - services.risk_manager - [32mINFO[0m - ✅ Планировщик сброса рисков запущен
+2026-01-11 02:42:30 - core.signal_analyzer_service - [32mINFO[0m - Загружено 4 пар для анализа
+2026-01-11 02:42:30 - core.advanced_signal_generator - [32mINFO[0m - Символы обновлены: 4 пар
+2026-01-11 02:42:30 - core.signal_analyzer_service - [32mINFO[0m - 🔍 Запуск анализа 4 пар...
+2026-01-11 02:42:30 - core.advanced_signal_generator - [32mINFO[0m - 🔄 Запуск анализа 4 пар
+2026-01-11 02:42:30 - analytics.unified_analyzer - [32mINFO[0m - 🔍 Анализ BTC/USDT
+2026-01-11 02:42:30 - analytics.unified_analyzer - [32mINFO[0m - 🔍 Анализ SOL/USDT
+2026-01-11 02:42:30 - analytics.unified_analyzer - [32mINFO[0m - 🔍 Анализ BNB/USDT
+2026-01-11 02:42:30 - core.signal_tracker_service - [33mWARNING[0m - Ошибка получения цены для SOL/USDT: bybit {"retCode":10010,"retMsg":"Unmatched IP, please check your API key's bound IP addresses.","result":{},"retExtInfo":{},"time":1768084950603}
+2026-01-11 02:42:30 - analytics.multi_timeframe_analyzer - [31mERROR[0m - Ошибка анализа BTC/USDT 15m: bybit {"retCode":10010,"retMsg":"Unmatched IP, please check your API key's bound IP addresses.","result":{},"retExtInfo":{},"time":1768084950603}
+2026-01-11 02:42:30 - analytics.multi_timeframe_analyzer - [31mERROR[0m - Ошибка анализа SOL/USDT 15m: bybit {"retCode":10010,"retMsg":"Unmatched IP, please check your API key's bound IP addresses.","result":{},"retExtInfo":{},"time":1768084950603}
+2026-01-11 02:42:30 - analytics.multi_timeframe_analyzer - [31mERROR[0m - Ошибка анализа BNB/USDT 15m: bybit {"retCode":10010,"retMsg":"Unmatched IP, please check your API key's bound IP addresses.","result":{},"retExtInfo":{},"time":1768084950603}
+2026-01-11 02:42:30 - analytics.multi_timeframe_analyzer - [31mERROR[0m - Ошибка анализа BTC/USDT 1h: bybit {"retCode":10010,"retMsg":"Unmatched IP, please check your API key's bound IP addresses.","result":{},"retExtInfo":{},"time":1768084950603}
+2026-01-11 02:42:30 - analytics.multi_timeframe_analyzer - [31mERROR[0m - Ошибка анализа SOL/USDT 1h: bybit {"retCode":10010,"retMsg":"Unmatched IP, please check your API key's bound IP addresses.","result":{},"retExtInfo":{},"time":1768084950603}
+2026-01-11 02:42:30 - analytics.multi_timeframe_analyzer - [31mERROR[0m - Ошибка анализа BNB/USDT 1h: bybit {"retCode":10010,"retMsg":"Unmatched IP, please check your API key's bound IP addresses.","result":{},"retExtInfo":{},"time":1768084950603}
+2026-01-11 02:42:30 - analytics.multi_timeframe_analyzer - [31mERROR[0m - Ошибка анализа BTC/USDT 4h: bybit {"retCode":10010,"retMsg":"Unmatched IP, please check your API key's bound IP addresses.","result":{},"retExtInfo":{},"time":1768084950603}
+2026-01-11 02:42:30 - analytics.multi_timeframe_analyzer - [31mERROR[0m - Ошибка анализа SOL/USDT 4h: bybit {"retCode":10010,"retMsg":"Unmatched IP, please check your API key's bound IP addresses.","result":{},"retExtInfo":{},"time":1768084950603}
+2026-01-11 02:42:30 - analytics.multi_timeframe_analyzer - [31mERROR[0m - Ошибка анализа BNB/USDT 4h: bybit {"retCode":10010,"retMsg":"Unmatched IP, please check your API key's bound IP addresses.","result":{},"retExtInfo":{},"time":1768084950603}
+2026-01-11 02:42:30 - analytics.multi_timeframe_analyzer - [32mINFO[0m - 📊 MTF анализ BTC/USDT: сигнал=none, уверенность=0.00, паттернов=0
+2026-01-11 02:42:30 - analytics.multi_timeframe_analyzer - [32mINFO[0m - 📊 MTF анализ SOL/USDT: сигнал=none, уверенность=0.00, паттернов=0
+2026-01-11 02:42:30 - analytics.multi_timeframe_analyzer - [32mINFO[0m - 📊 MTF анализ BNB/USDT: сигнал=none, уверенность=0.00, паттернов=0
+2026-01-11 02:42:30 - analytics.unified_analyzer - [32mINFO[0m - 🔍 Анализ ETH/USDT
+2026-01-11 02:42:31 - analytics.multi_timeframe_analyzer - [31mERROR[0m - Ошибка анализа ETH/USDT 15m: bybit {"retCode":10010,"retMsg":"Unmatched IP, please check your API key's bound IP addresses.","result":{},"retExtInfo":{},"time":1768084951504}
+2026-01-11 02:42:31 - analytics.multi_timeframe_analyzer - [31mERROR[0m - Ошибка анализа ETH/USDT 1h: bybit {"retCode":10010,"retMsg":"Unmatched IP, please check your API key's bound IP addresses.","result":{},"retExtInfo":{},"time":1768084951504}
+2026-01-11 02:42:31 - analytics.multi_timeframe_analyzer - [31mERROR[0m - Ошибка анализа ETH/USDT 4h: bybit {"retCode":10010,"retMsg":"Unmatched IP, please check your API key's bound IP addresses.","result":{},"retExtInfo":{},"time":1768084951504}
+2026-01-11 02:42:31 - analytics.multi_timeframe_analyzer - [32mINFO[0m - 📊 MTF анализ ETH/USDT: сигнал=none, уверенность=0.00, паттернов=0
+2026-01-11 02:42:31 - core.advanced_signal_generator - [32mINFO[0m - ✅ Анализ завершен. Найдено 0 сигналов
+2026-01-11 02:42:31 - core.signal_analyzer_service - [32mINFO[0m - ✅ Анализ завершен. Найдено 0 валидных сигналов
+2026-01-11 02:42:31 - core.market_worker - [32mINFO[0m - ✅ Цикл анализа #1 завершен за 2.2с. Найдено сигналов: 0
+2026-01-11 02:42:46 - core.signal_tracker_service - [33mWARNING[0m - Ошибка получения цены для SOL/USDT: bybit {"retCode":10010,"retMsg":"Unmatched IP, please check your API key's bound IP addresses.","result":{},"retExtInfo":{},"time":1768084966525}
+2026-01-11 02:43:40 - __main__ - [32mINFO[0m - ✅ База данных инициализирована
+2026-01-11 02:43:41 - __main__ - [32mINFO[0m - ✅ Подключение к ByBit установлено
+2026-01-11 02:43:41 - __main__ - [32mINFO[0m - 👥 Найдено PREMIUM пользователей: 1
+2026-01-11 02:43:41 - __main__ - [32mINFO[0m -    👤 924451210: BTC/USDT,ETH/USDT,SOL/USDT,BNB/USDT
+2026-01-11 02:43:41 - core.market_worker - [32mINFO[0m - Market Worker конфигурация: анализ каждые 120с, трекинг каждые 15с, макс 15 пар
+2026-01-11 02:43:41 - __main__ - [32mINFO[0m - ✅ MarketWorker инициализирован
+2026-01-11 02:43:41 - __main__ - [32mINFO[0m - ✅ Команды бота установлены
+2026-01-11 02:43:41 - __main__ - [32mINFO[0m - 🚀 Бот запущен и готов к работе!
+2026-01-11 02:43:41 - __main__ - [32mINFO[0m - 📊 MarketWorker запущен в фоновом режиме
+2026-01-11 02:43:41 - __main__ - [32mINFO[0m - 🚀 Запуск основного MarketWorker...
+2026-01-11 02:43:41 - core.market_worker - [32mINFO[0m - 🚀 Запуск оптимизированного MarketWorker...
+2026-01-11 02:43:41 - core.signal_tracker_service - [32mINFO[0m - ✅ Загружено 1 активных сигналов из БД
+2026-01-11 02:43:41 - core.market_worker - [32mINFO[0m - 🎯 Запуск цикла отслеживания сигналов
+2026-01-11 02:43:41 - core.market_worker - [32mINFO[0m - 📊 Запуск цикла анализа рынка
+2026-01-11 02:43:41 - core.market_worker - [32mINFO[0m - 🔔 Запуск цикла проверки подписок
+2026-01-11 02:43:41 - services.risk_manager - [32mINFO[0m - ✅ Планировщик сброса рисков запущен
+2026-01-11 02:43:42 - core.signal_analyzer_service - [32mINFO[0m - Загружено 4 пар для анализа
+2026-01-11 02:43:42 - core.advanced_signal_generator - [32mINFO[0m - Символы обновлены: 4 пар
+2026-01-11 02:43:42 - core.signal_analyzer_service - [32mINFO[0m - 🔍 Запуск анализа 4 пар...
+2026-01-11 02:43:42 - core.advanced_signal_generator - [32mINFO[0m - 🔄 Запуск анализа 4 пар
+2026-01-11 02:43:42 - analytics.unified_analyzer - [32mINFO[0m - 🔍 Анализ BNB/USDT
+2026-01-11 02:43:42 - analytics.unified_analyzer - [32mINFO[0m - 🔍 Анализ SOL/USDT
+2026-01-11 02:43:42 - analytics.unified_analyzer - [32mINFO[0m - 🔍 Анализ ETH/USDT
+2026-01-11 02:43:47 - analytics.multi_timeframe_analyzer - [32mINFO[0m - 📊 MTF анализ BNB/USDT: сигнал=SELL, уверенность=1.00, паттернов=2
+2026-01-11 02:43:47 - analytics.multi_timeframe_analyzer - [32mINFO[0m - 📊 MTF анализ SOL/USDT: сигнал=SELL, уверенность=1.00, паттернов=2
+2026-01-11 02:43:47 - analytics.multi_timeframe_analyzer - [32mINFO[0m - 📊 MTF анализ ETH/USDT: сигнал=none, уверенность=0.00, паттернов=0
+2026-01-11 02:43:47 - analytics.unified_analyzer - [32mINFO[0m - 🔍 Анализ BTC/USDT
+2026-01-11 02:43:48 - analytics.multi_timeframe_analyzer - [32mINFO[0m - 📊 MTF анализ BTC/USDT: сигнал=none, уверенность=0.00, паттернов=0
+2026-01-11 02:43:48 - analytics.unified_analyzer - [32mINFO[0m - ⏭️  BNB/USDT: качество LOW ниже требуемого MEDIUM
+2026-01-11 02:43:48 - analytics.unified_analyzer - [32mINFO[0m - ⏭️  SOL/USDT: качество LOW ниже требуемого MEDIUM
+2026-01-11 02:43:48 - core.advanced_signal_generator - [32mINFO[0m - ✅ Анализ завершен. Найдено 0 сигналов
+2026-01-11 02:43:48 - core.signal_analyzer_service - [32mINFO[0m - ✅ Анализ завершен. Найдено 0 валидных сигналов
+2026-01-11 02:43:48 - core.market_worker - [32mINFO[0m - ✅ Цикл анализа #1 завершен за 6.6с. Найдено сигналов: 0
+2026-01-11 02:45:48 - core.advanced_signal_generator - [32mINFO[0m - Символы обновлены: 4 пар
+2026-01-11 02:45:48 - core.signal_analyzer_service - [32mINFO[0m - 🔍 Запуск анализа 4 пар...
+2026-01-11 02:45:48 - core.advanced_signal_generator - [32mINFO[0m - 🔄 Запуск анализа 4 пар
+2026-01-11 02:45:48 - analytics.unified_analyzer - [32mINFO[0m - 🔍 Анализ BNB/USDT
+2026-01-11 02:45:48 - analytics.unified_analyzer - [32mINFO[0m - 🔍 Анализ SOL/USDT
+2026-01-11 02:45:48 - analytics.unified_analyzer - [32mINFO[0m - 🔍 Анализ ETH/USDT
+2026-01-11 02:45:50 - analytics.multi_timeframe_analyzer - [32mINFO[0m - 📊 MTF анализ BNB/USDT: сигнал=SELL, уверенность=1.00, паттернов=2
+2026-01-11 02:45:50 - analytics.multi_timeframe_analyzer - [32mINFO[0m - 📊 MTF анализ SOL/USDT: сигнал=SELL, уверенность=1.00, паттернов=2
+2026-01-11 02:45:50 - analytics.multi_timeframe_analyzer - [32mINFO[0m - 📊 MTF анализ ETH/USDT: сигнал=none, уверенность=0.00, паттернов=0
+2026-01-11 02:45:50 - analytics.unified_analyzer - [32mINFO[0m - 🔍 Анализ BTC/USDT
+2026-01-11 02:45:50 - analytics.unified_analyzer - [32mINFO[0m - ⏭️  BNB/USDT: качество LOW ниже требуемого MEDIUM
+2026-01-11 02:45:51 - analytics.unified_analyzer - [32mINFO[0m - ⏭️  SOL/USDT: качество LOW ниже требуемого MEDIUM
+2026-01-11 02:45:51 - analytics.multi_timeframe_analyzer - [32mINFO[0m - 📊 MTF анализ BTC/USDT: сигнал=none, уверенность=0.00, паттернов=0
+2026-01-11 02:45:51 - core.advanced_signal_generator - [32mINFO[0m - ✅ Анализ завершен. Найдено 0 сигналов
+2026-01-11 02:45:51 - core.signal_analyzer_service - [32mINFO[0m - ✅ Анализ завершен. Найдено 0 валидных сигналов
+2026-01-11 02:45:51 - core.market_worker - [32mINFO[0m - ✅ Цикл анализа #2 завершен за 3.1с. Найдено сигналов: 0
+2026-01-11 02:46:07 - __main__ - [32mINFO[0m - 🛑 Останавливаем компоненты бота...
+2026-01-11 02:46:07 - core.market_worker - [32mINFO[0m - 🛑 MarketWorker остановлен по запросу
+2026-01-11 02:46:07 - core.market_worker - [32mINFO[0m - 🛑 Завершение работы MarketWorker...
+2026-01-11 02:46:07 - services.risk_manager - [32mINFO[0m - 🛑 Сброс рисков остановлен
+2026-01-11 02:46:07 - services.risk_manager - [32mINFO[0m - 🛑 Планировщик сброса рисков остановлен
+2026-01-11 02:46:07 - core.market_worker - [32mINFO[0m - ✅ MarketWorker полностью остановлен
+2026-01-11 02:46:07 - __main__ - [32mINFO[0m - 🔌 Закрываем соединение с биржей...
+2026-01-11 02:46:07 - __main__ - [32mINFO[0m - 🔌 Закрываем сессию бота...
+2026-01-11 02:46:07 - __main__ - [32mINFO[0m - ✅ Бот полностью остановлен
